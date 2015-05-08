@@ -6,8 +6,8 @@
 
 [schematic](https://github.com/rene-dev/rene-dev.github.io/raw/master/IRAMX-drv-v3.3sch.pdf)
 
-[html bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.csv)
+[html bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.html)
 
 [csv bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.csv)
 
-[txt bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.csv)
+[txt bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.txt)
