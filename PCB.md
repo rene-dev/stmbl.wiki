@@ -23,3 +23,5 @@ Parts are about 70€
 * hw version 3.2: drain and source swapped on Q1 and Q3
 
 ### Jumpers ###
+#### SJ1 ####
+resolver 
