@@ -24,4 +24,10 @@ Parts are about 70€
 
 ### Jumpers ###
 #### SJ1 ####
-resolver 
+Close for resolvers with a 1:1 transmission ratio
+#### JP4 ####
+Fan supply voltage, 12V or 24V
+#### JP5 ####
+Feedback supply voltage, 5V or 12V
+#### JP6 ####
+Command supply voltage, 5V or 12V
