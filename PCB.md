@@ -21,6 +21,7 @@ Parts are about 70€
 * Do not populate R7
 * Tacho support broken, do not populate R38 and R51
 * hw version 3.2: drain and source swapped on Q1 and Q3
+* hw version 3.3: jp6 24v jumper setting is 5v
 
 ### Jumpers ###
 #### SJ1 ####
