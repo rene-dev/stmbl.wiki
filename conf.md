@@ -43,7 +43,7 @@
 * conf0.max_temp temperature limit (°C)
   * disable drive
 * conf0.high_temp temperature limit (°C)
-  * reduce mac current
+  * reduce max current
 * conf0.fan_temp temperature limit (°C)
   * activate fan
 * conf0.max_pos_error max positon error (rad)
