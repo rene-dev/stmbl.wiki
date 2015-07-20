@@ -1,0 +1,55 @@
+### conf Pins ###
+#### Motor ####
+[measure parameters](https://github.com/rene-dev/stmbl/wiki/motor_parameters)
+* conf0.r phase-neutral resistance (ohms)
+* conf0.l phase-neutral inductance (henry)
+* conf0.j inertia (kg*m^2)
+* conf0.psi torque constant (Nm/A)
+* conf0.pole_count number of pole pairs
+* conf0.max_vel max velocity (rad/s)
+* conf0.max_acc max acceleration (rad/s^2)
+* conf0.max_force max torque (Nm)
+* conf0.max_cur max current (A)
+
+#### Feedback ####
+* conf0.fb_offset offset feedback to magnetic field (rad)
+* conf0.autophase use autophasing for feedback offset
+* conf0.fb_rev feedback reverse
+* conf0.fb_res feedback resolution (1/rad)
+* conf0.sin_offset adc sin offset
+* conf0.cos_offset adc cos offset
+* conf0.sin_gain adc sin gain
+* conf0.cos_gain adc cos gain
+
+#### PID ####
+* conf0.pos_p pid velocity proportional gain (1/s)
+* conf0.acc_p pid velocity proportional gain (1/s)
+* conf0.acc_pi pid velocity integral gain
+* conf0.cur_p pid current proportional gain (V/A)
+* conf0.cur_i pid current integral gain (V/A)
+* conf0.cur_ff pid current ff0 gain (V/A)
+
+#### Command ####
+* conf0.cmd_rev command reverse
+* conf0.cmd_res command resolution (1/rad)
+
+#### Limits ####
+* conf0.max_volt voltage limit (V)
+  * disable drive
+* conf0.high_volt brake resistor limit (V)
+  * activate brake resistor
+* conf0.low_volt voltage limit (V)
+  * disable drive
+* conf0.max_temp temperature limit (°C)
+  * disable drive
+* conf0.high_temp temperature limit (°C)
+  * reduce mac current
+* conf0.fan_temp temperature limit (°C)
+  * activate fan
+* conf0.max_pos_error max positon error (rad)
+  * disable drive
+* conf0.max_sat max saturation time (s)
+  * disable drive
+
+#### Misc ####
+* conf0.out_rev output reverse
