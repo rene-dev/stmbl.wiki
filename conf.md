@@ -1,7 +1,7 @@
 ### conf Pins ###
 #### Motor ####
-[measure parameters](https://github.com/rene-dev/stmbl/wiki/motor_parameters)
-* conf0.r phase-neutral resistance (ohms)
+[measure parameters](https://github.com/rene-dev/stmbl/wiki/motor-parameters)
+* conf0.r phase-neutral resistance (ohm)
 * conf0.l phase-neutral inductance (henry)
 * conf0.j inertia (kg*m^2)
 * conf0.psi torque constant (Nm/A)
