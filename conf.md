@@ -5,7 +5,7 @@
 * conf0.l phase-neutral inductance (henry)
 * conf0.j inertia (kg*m^2)
 * conf0.psi torque constant (Nm/A)
-* conf0.pole_count number of pole pairs
+* conf0.polecount number of pole pairs
 * conf0.max_vel max velocity (rad/s)
 * conf0.max_acc max acceleration (rad/s^2)
 * conf0.max_force max torque (Nm)
