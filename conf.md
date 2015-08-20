@@ -24,10 +24,10 @@
 #### PID ####
 * conf0.pos_p pid velocity proportional gain (1/s)
 * conf0.acc_p pid velocity proportional gain (1/s)
-* conf0.acc_pi pid velocity integral gain
-* conf0.cur_p pid current proportional gain (V/A)
-* conf0.cur_i pid current integral gain (V/A)
-* conf0.cur_ff pid current ff0 gain (V/A)
+* conf0.acc_pi pid velocity integral gain (1/s)
+* conf0.cur_p pid current proportional gain
+* conf0.cur_i pid current integral gain
+* conf0.cur_ff pid current ff0 gain
 
 #### Command ####
 * conf0.cmd_rev command reverse
