@@ -33,3 +33,5 @@ Fan supply voltage, 12V or 24V
 Feedback supply voltage, 5V or 12V
 #### JP6 ####
 Command supply voltage, 5V or 12V
+#### JP9 ####
+enable feed for resolver excitation coil, connect 1-2, 3-4
