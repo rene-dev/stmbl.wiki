@@ -9,7 +9,8 @@
 * conf0.max_vel max velocity (rad/s)
 * conf0.max_acc max acceleration (rad/s^2)
 * conf0.max_force max torque (Nm)
-* conf0.max_cur max current (A)
+* conf0.max_ac_cur max AC current (A)
+* conf0.max_dc_cur max DC current (A)
 
 #### Feedback ####
 * conf0.fb_offset offset feedback to magnetic field (rad)
