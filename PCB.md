@@ -19,7 +19,8 @@ Parts are about 70€
 
 ### Errata ###
 * Do not populate R7
-* Tacho support broken, do not populate R38 and R51
+* Fan Tacho support broken, do not populate R38 and R51
+* 5v encoders will fry the f4, voltage divider needs adjustment
 * hw version 3.2: drain and source swapped on Q1 and Q3
 * hw version 3.3: jp6 24v jumper setting is 5v
 
@@ -32,3 +33,5 @@ Fan supply voltage, 12V or 24V
 Feedback supply voltage, 5V or 12V
 #### JP6 ####
 Command supply voltage, 5V or 12V
+#### JP9 ####
+enable feed for resolver excitation coil, connect 1-2, 3-4
