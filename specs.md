@@ -22,7 +22,7 @@ note 3: for analog input
 ##### output:
 | connector | abs. MIN | MIN | TYP | MAX | abs. MAX | unit | note |
 |:----------|:---------|:----|:----|:----|:---------|:-----|:-----|
-| UVW       | 0        | 0   | HV - 1.6 | HV - 1.5 | 400      | V    |      |
+| UVW       | 0        | HV - 1.7 | HV - 1.6 | HV - 1.5 | 400      | V    |      |
 | UVW       | -20      | -10 |     | 10  | 20       | A    |      |
 | CMD VCC   | 0        | 0   | 5/12| 12  | 12       | V    |      |
 | CMD VCC   | 0        | 0   |     | 100 | 150      | mA   |      |
