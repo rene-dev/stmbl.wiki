@@ -11,11 +11,13 @@
 | CMD       | -100     | -15 |     | 15  | 100      | mA   |      |
 | FB        | -2.2     | -1  |     | 24  | 32       | V    |      |
 | FB diff.  | -24      | -5  |     | 5   | 24       | V    |      |
-| FB diff.  |          | 0.3 | 1   | 1.2 |          | Vpp  |      |
+| FB diff.  |          | 0.3 | 1   | 1.2 |          | Vpp  | 3    |
 | FB        | -100     | -15 |     | 15  | 100      | mA   |      |
 note 1: depends on brake, fan and encoder consumption
 
 note 2: depends on PCB and driver cooling
+
+note 3: for analog input
 
 ##### output:
 | connector | abs. MIN | MIN | TYP | MAX | abs. MAX | unit | note |
@@ -29,5 +31,5 @@ note 2: depends on PCB and driver cooling
 | BRAKE     | 0        | 0   | 24  | 24  | 25       | V    |      |
 | BRAKE     | 0        | 0   |     | 3   | 4        | A    |      |
 | FAN       | 0        | 0   | 12/24| 24 | 25       | V    |      |
-| FAN       | 0        | 0   |     | 3   | 4        | A    | 3    |
-note 3: current @12V depends on 12V regulator
+| FAN       | 0        | 0   |     | 3   | 4        | A    | 4    |
+note 4: current @12V depends on 12V regulator
