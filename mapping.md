@@ -1,28 +1,46 @@
 #### PCB Version 3.3
 ##### F4
-| connector | signal      | pin  | function block | note  |
+| connector | signal      | pin  | function block | usage |
 |:----------|:------------|:-----|:---------------|:------|
 | CMD:1/2   | CMD:A       | PA9  | TIM1:CH2       | enc   |
+| CMD:1/2   | CMD:A       | PA9  | IN             |       |
 | CMD:3/6   | CMD:B       | PA8  | TIM1:CH1       | enc   |
-| CMD:3/4   | CMD:Z       | PD2  | IO             | enc   |
-| CMD:3/4   | CMD:RX      | PD2  | UART5:RX       | RS485 |
-| CMD:3/4   | CMD:TX      | PC12 | UART5:TX       | RS485 |
-|           | CMD:TX_EN   | PB13 | IO             | RS485 |
+| CMD:3/6   | CMD:B       | PA8  | IN             |       |
+| CMD:4/5   | CMD:Z       | PD2  | IN             | (enc) |
+| CMD:4/5   | CMD:EN      | PC12 | IN             | en    |
+| CMD:4/5   | CMD:RX      | PD2  | UART5:RX       | RS485 |
+| CMD:4/5   | CMD:TX      | PC12 | UART5:TX       | RS485 |
+|           | CMD:TX_EN   | PB13 | OUT            | RS485 |
+|           | CMD:TX_EN   | PB13 | TIM1:CH1n      |       |
 | FB:1/2    | FB:A        | PC6  | TIM3:CH1       | enc   |
+| FB:1/2    | FB:A        | PC6  | TIM8:CH1       |       |
+| FB:1/2    | FB:A        | PC6  | IN             |       |
+| FB:1/2    | FB:SIN      | PC4  | ADC1:CH14      | res   |
+| FB:1/2    | FB:SIN      | PC4  | ADC2:CH14      |       |
+| FB:1/2    | FB:SIN      | PC4  | IN             |       |
 | FB:3/6    | FB:B        | PC7  | TIM3:CH2       | enc   |
-| FB:3/4    | FB:Z        | PB11 | IO             | enc   |
-| FB:3/4    | FB:RX       | PB11 | UART3:RX       | RS485 |
-| FB:3/4    | FB:TX       | PV10 | UART3:TX       | RS485 |
-|           | FB:TX_EN    | PB12 | IO             | RS485 |
-| FB:1/2    | FB:SIN      | PC4  | ADC1:CH4       |       |
-| FB:3/6    | FB:COS      | PC5  | ADC2:CH5       |       |
+| FB:3/6    | FB:B        | PC7  | TIM8:CH2       |       |
+| FB:3/6    | FB:B        | PC7  | IN             |       |
+| FB:3/6    | FB:COS      | PC5  | ADC1:CH15      |       |
+| FB:3/6    | FB:COS      | PC5  | ADC2:CH15      | res   |
+| FB:3/6    | FB:COS      | PC5  | ADC2:CH15      |       |
+| FB:4/5    | FB:Z        | PB11 | IN             | (enc) |
+| FB:4/5    | FB:RX       | PB11 | UART3:RX       | RS485 |
+| FB:4/5    | FB:RX       | PB11 | TIM2:CH4       |       |
+| FB:4/5    | FB:RX       | PB11 | IN             |       |
+| FB:4/5    | FB:TX       | PB10 | UART3:TX       | RS485 |
+| FB:4/5    | FB:TX       | PB10 | TIM2:CH3       |       |
+| FB:4/5    | FB:TX       | PB10 | OUT            |       |
+|           | FB:TX_EN    | PB12 | OUT            | RS485 |
 | FB:4/5    | FB:REF      | PA5  | TIM2:CH1       |       |
+| FB:4/5    | FB:REF      | PA5  | TIM8:CH1N      | res   |
+| FB:4/5    | FB:REF      | PA5  | IO             |       |
 |           | HV:RX       | PA3  | USART2:RX      |       |
 |           | HV:TX       | PA2  | USART2:TX      |       |
-| FAN:1     | FAN:EN      | PC8  | IO             |       |
+| FAN:1     | FAN:EN      | PC8  | OUT            | fan   |
 | FAN:1     | FAN:EN      | PC8  | TIM3:CH3       |       |
 | FAN:1     | FAN:EN      | PC8  | TIM8:CH3       |       |
-| BRAKE:1   | BRAKE:EN    | PC9  | IO             |       |
+| BRAKE:1   | BRAKE:EN    | PC9  | OUT            | brake |
 | BRAKE:1   | BRAKE:EN    | PC9  | TIM3:CH4       |       |
 | BRAKE:1   | BRAKE:EN    | PC9  | TIM8:CH4       |       |
 | IO:1      | IO:CAN1:TX  | PB9  | CAN1:TX        |       |
@@ -73,7 +91,7 @@
 | JP7:4     | JP7:NRST    | NRST | NRST           |       |
 
 ##### F1
-| connector | signal       | pin  | function block | note  |
+| connector | signal       | pin  | function block | usage |
 |:----------|:-------------|:-----|:---------------|:------|
 | JP1:1     | JP7:SWCLK    | PA14 | SWCLK          |       |
 | JP1:1     | JP7:1        | PA14 | IO             |       |
