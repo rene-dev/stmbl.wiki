@@ -11,4 +11,4 @@
 2. measure frequency F (Hz) and peak-to-peak, line-to-line voltage U0 (V)
 3. convert to line-to-neutral voltage U1 = U0/sqrt(3)
 3. convert to amplitude U2 = U1/2
-3. convert to torque constant conf0.psi = U2/F
+3. convert to torque constant conf0.psi = U2/F/2.0/PI
