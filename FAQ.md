@@ -12,8 +12,10 @@ http://linuxcnc.org/docs/html/hal/intro.html#_hal_concepts
 The functionality is spread over multiple modules (.comp files in src/comps/), they communicate over pins (shared floats)
 All pins can be linked arbitrarily at runtime.
 comps are calculated in realtime at 5KHz or in the main loop, defined by the function name in the comp, RT for realtime, NRT for non-realtime.
-the order of including (https://github.com/rene-dev/stmbl/blob/master/src/main.c#L123-L159) defines the order of calculation.
-the basic linking and parameter setting is done in link_pid() and set_MOTOR_XYZ() in the src/link.c
-the main signal flow is: read inputs, error/state handling(adc.comp, enc*.comp, res.comp, fault.comp);    reverse, feedback offset and speed calculation(rev.comp, cauto.comp, pderiv.comp);  pid loop(pid.comp);  current pid and motor model(curpid.comp, pmsm.comp);  inverse park, output(idq.comp, pwm2uart.comp)
-low speed IO and terminal is done in non-realtime (term.comp, led.comp, fan.comp, brake.comp)
-the current layout (motsim branch, a bit different from master): http://crinq.de/stmbl/test.pdf
+The order of including (https://github.com/rene-dev/stmbl/blob/master/src/main.c#L123-L159) defines the order of calculation.
+
+The basic linking and parameter setting is done in link_pid() and set_MOTOR() in the src/link.c
+the main signal flow is: read inputs, error/state handling(adc.comp, enc*.comp, res.comp, fault.comp);    reverse, feedback offset and speed calculation(rev.comp, cauto.comp, pderiv.comp);  pid loop(pid.comp);  current pid and motor model(curpid.comp, pmsm.comp);  inverse park, output(idq.comp, pwm2uart.comp).
+
+Low speed IO and terminal is done in non-realtime. (term.comp, led.comp, fan.comp, brake.comp)
+The current layout (motsim branch, a bit different from master): http://crinq.de/stmbl/test.pdf
