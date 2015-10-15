@@ -3,12 +3,6 @@ Parts are about 70€
 
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1OWq0bFBBQmDOhbg0TamvKm7LvYaPHRf1l9Nc3Xb0f-A/edit?usp=sharing)
 
-[html bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.html)
-
-[csv bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.csv)
-
-[txt bom](https://github.com/rene-dev/rene-dev.github.io/raw/master/stmbl33bom.txt)
-
 ### Board files as PDF ###
 
 [bottom place](https://github.com/rene-dev/rene-dev.github.io/raw/master/IRAMX-drv-v3.3bot.pdf)
