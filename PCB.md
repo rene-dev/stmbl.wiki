@@ -37,7 +37,7 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * verify erratas are met
 * visually inspect board for solder bridges
 * connect 24v to X8, limit to 0.15A. current should be about 0.1A
-* check 12V and 3.3V supply on test points on f4 side of boars
+* check 12V, 5V and 3.3V supply on test points on f4 side of board
 * check 15V and 3.3V on f1 side, using ground reference on f1 side
 * flash f1 firmware
 * flash f4 firmware
@@ -46,5 +46,5 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * check pwm2uart0.dc_volt, should be the voltage on X9, test with 24v, if not check R1, R12, R2, R9
 * check pwm2uart0.hv_temp, should be room temperature in °C, if not check R4
 * if they all read 0, there is no communication to f1. check power and firmware.
-* set jumpers for used feedback system
-* check feedback system
+* set jumpers and firmware for used feedback system
+* check feedback system with servoterm
