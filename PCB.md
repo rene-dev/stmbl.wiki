@@ -21,6 +21,7 @@ Parts are about 70€
 ### Jumpers ###
 #### SJ1 ####
 Close for resolvers with a 1:1 transmission ratio
+* not needed anymore on some firmware versions.
 #### JP4 ####
 Fan supply voltage, 12V or 24V
 #### JP5 ####
@@ -29,3 +30,19 @@ Feedback supply voltage, 5V or 12V
 Command supply voltage, 5V or 12V
 #### JP9 ####
 enable feed for resolver excitation coil, connect 1-2, 3-4
+* not needed anymore on some firmware versions.
+### post-assembly testing on V3.3 ###
+* verify erratas are met
+* visually inspect board for solder bridges
+* connect 24v to X8, limit to 0.15A. current should be about 0.1A
+* check 12V and 3.3V supply on test points on f4 side of boars
+* check 15V and 3.3V on f1 side, using ground reference on f1 side
+* flash f1 firmware
+* flash f4 firmware
+* connect via servoterm
+* check pwm2uart0.dc_cur, should be around 0, but not exactly 0, if not check R10 and R11
+* check pwm2uart0.dc_volt, should be the voltage on X9, test with 24v, if not check R1, R12, R2, R9
+* check pwm2uart0.hv_temp, should be room temperature in °C, if not check R4
+* if they all read 0, there is no communication to f1. check power and firmware.
+* set jumpers for used feedback system
+* check feedback system
