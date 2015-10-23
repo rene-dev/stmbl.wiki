@@ -4,6 +4,7 @@ Parts are about 70€
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1OWq0bFBBQmDOhbg0TamvKm7LvYaPHRf1l9Nc3Xb0f-A/edit?usp=sharing)
 
 ### Board files as PDF ###
+**warning: these are a bit outdated, only the ones in the git are up to date**
 
 [bottom place](https://github.com/rene-dev/rene-dev.github.io/raw/master/IRAMX-drv-v3.3bot.pdf)
 
