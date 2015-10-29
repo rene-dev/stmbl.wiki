@@ -1,5 +1,5 @@
 #### STMBL RJ45 Pinout
-| Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu  | SSI / BiSS / EnDat | RS422 / Mesa SS |
+| Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu / RS485  | SSI / BiSS / EnDat | RS422 / Mesa SS |
 | --------------- | :--------| :-----| :-------|:---------|:------|:-------|:-------------------|:----------------|
 | 1 Orange Stripe | Sin +    |       | A+      |          | Sin + |        | CLK +              |                 |
 | 2 Orange        | Sin -    |       | A-      |          | Sin - |        | CLK -              |                 |
