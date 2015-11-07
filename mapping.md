@@ -20,6 +20,7 @@
 | FB:1/2    | FB:SIN      | PC4  | IN             |       |
 | FB:3/6    | FB:B        | PC7  | TIM3:CH2       | enc   |
 | FB:3/6    | FB:B        | PC7  | TIM8:CH2       |       |
+| FB:3/6    | FB:B        | PC7  | USART6:RX      |       |
 | FB:3/6    | FB:B        | PC7  | IN             |       |
 | FB:3/6    | FB:COS      | PC5  | ADC1:CH15      |       |
 | FB:3/6    | FB:COS      | PC5  | ADC2:CH15      | res   |
@@ -139,3 +140,75 @@
 |           | HV:WL        | PA10 | IO             |       |
 |           | RX           | PA3  | USART2:RX      |       |
 |           | TX           | PA2  | USART2:TX      |       |
+
+
+#### PCB Version 3.4
+##### F4
+| signal   | function blocks                | pins             | note                      |
+|:---------|:-------------------------------|:-----------------|:--------------------------|
+| CMD_A    | tim2_ch2, usart1_rx, spi1_miso | pa15, pb7, pb4   |                           |
+| CMD_A_EN | gpio                           |                  |                           |
+| CMD_B    | tim2_ch1, usart1_ck, spi1_sck  | pa8, pb3         |                           |
+| CMD_B_EN | gpio                           |                  |                           |
+| CMD_C    | usart1_tx, spi1_mosi           | pb6, pb5         |                           |
+| CMD_C_EN | gpio                           |                  |                           |
+| CMD_D    | gpio                           |                  |                           |
+| CMD_D_EN | gpio                           |                  |                           |
+| FB0_A    | tim1_ch2, usart3_rx, spi2_miso | pe9, pb11, pb14  |                           |
+| FB0_A_EN | gpio                           |                  |                           |
+| FB0_B    | tim1_ch1, usart3_ck, spi2_sck  | pe11, pd10, pd13 |                           |
+| FB0_B_EN | gpio                           |                  |                           |
+| FB0_C    | usart3_tx, spi2_mosi           | pd8, pd15        |                           |
+| FB0_C_EN | gpio                           |                  |                           |
+| FB0_AIN  | adc_inX                        |                  | FB0 current/ptc/ntc sense |
+| FB0_EN   | gpio                           |                  | FB0 VCC EN                |
+| FB0_SIN  | adc_inX                        |                  |                           |
+| FB0_COS  | adc_inX                        |                  |                           |
+| I2S_CK   | i2s2_ck                        | pb10             | FB0 high res adc          |
+| I2S_WS   | i2s2_ws                        | pb12             | FB0 high res adc          |
+| I2S_SD   | i2s2_sd                        | pc3              | FB0 high res adc          |
+| FB1_A    | tim4_ch2, usart6_rx, spi3_miso | pd12, pc7, pc11  |                           |
+| FB1_A_EN | gpio                           |                  |                           |
+| FB1_B    | tim4_ch1, usart6_ck, spi3_sck  | pd13, pc8, pc10  |                           |
+| FB1_B_EN | gpio                           |                  |                           |
+| FB1_C    | usart6_tx, spi3_mosi           | pc6, pc12        |                           |
+| FB1_C_EN | gpio                           |                  |                           |
+| FB1_AIN  | adc_inX                        |                  | FB1 current/ptc/ntc sense |
+| FB1_EN   | gpio                           |                  | FB1 VCC EN                |
+| FB1_SIN  | adc_inX                        |                  |                           |
+| FB1_COS  | adc_inX                        |                  |                           |
+| HV_TX    | uart4_tx                       | pa0              |                           |
+| HV_RX    | uart4_rx                       | pa1              |                           |
+| I2C_SCL  | i2c1_scl                       | pb8              |                           |
+| I2C_SDA  | i2c1_sda                       | pb9              |                           |
+| CAN_TX   | can1_tx                        | pd1              |                           |
+| CAN_RX   | can1_rx                        | pd0              |                           |
+| IO_TX    | usart2_tx                      | pd5              |                           |
+| IO_RX    | usart2_rx                      | pd6              |                           |
+| IO_CK    | usart2_ck                      | pd7              |                           |
+| USB_DP   |                                | pa12             |                           |
+| USB_DM   |                                | pa11             |                           |
+| SWDIO    |                                | pa13             |                           |
+| SWCLK    |                                | pa14             |                           |
+| OSC_IN   |                                | ph0              |                           |
+| OSC_OUT  |                                | ph1              |                           |
+| AIN0     | adc_inX                        |                  |                           |
+| AIN1     | adc_inX                        |                  |                           |
+| AIN2     | adc_inX                        |                  |                           |
+| AIN3     | adc_inX                        |                  |                           |
+| AIN_5V   | adc_inX                        |                  |                           |
+| AIN_24V  | adc_inX                        |                  |                           |
+| AIN_TEMP | adc_inX                        |                  |                           |
+| OUT0     | gpio                           |                  |                           |
+| OUT1     | gpio                           |                  |                           |
+| OUT2     | gpio                           |                  |                           |
+| OUT3     | gpio                           |                  | FAN                       |
+| LED0     | gpio                           |                  |                           |
+| LED1     | gpio                           |                  |                           |
+| LED2     | gpio                           |                  |                           |
+| LED3     | gpio                           |                  | CMD ready LED             |
+| LED4     | gpio                           |                  | CMD error LED             |
+| LED5     | gpio                           |                  | FB0 ready LED             |
+| LED6     | gpio                           |                  | FB0 error LED             |
+| LED7     | gpio                           |                  | FB1 ready LED             |
+| LED8     | gpio                           |                  | FB1 error LED             |
