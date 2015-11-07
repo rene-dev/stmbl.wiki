@@ -20,16 +20,16 @@ FB
 * SIN/COS
 
 ##### STMBL 3.3 RJ45 Pinout
-| Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu  | RS422 / Mesa SS |
-| --------------- | :--------| :-----| :-------|:---------|:------|:-------|:----------------|
-| 1 Orange Stripe | Sin +    |       | A+      |          | Sin + |        | RX+             |
-| 2 Orange        | Sin -    |       | A-      |          | Sin - |        | RX-             |
-| 3 Green Stripe  | Cos -    |       | B-      | Step -   | Cos - |        |                 |
-| 4 Blue          | Ref -    | B     | Z-      | Dir -    |       |2 = B   | TX+             |
-| 5 Blue Stripe   | Ref +    | A     | Z+      | Dir +    |       |1 = A   | TX-             |
-| 6 Green         | Cos +    |       | B+      | Step +   | Cos + |        |                 |
-| 7 Brown Stripe  |          | VCC   | VCC     | VCC      | VCC   |7 = VCC | VCC             |
-| 8 Brown         | GND      | GND   | GND     | GND      | GND   |8 = GND | GND             |
+| Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu  | Mesa SS | RS422 |
+| --------------- | :--------| :-----| :-------|:---------|:------|:-------|:--------|:------|
+| 1 Orange Stripe | Sin +    |       | A+      |          | Sin + |        | RX+     | RX+   |
+| 2 Orange        | Sin -    |       | A-      |          | Sin - |        | RX-     | RX-   |
+| 3 Green Stripe  | Cos -    |       | B-      | Step -   | Cos - |        |         |       |
+| 4 Blue          | Ref -    | B     | Z-      | Dir -    |       |2 = B   | TX+     | TX-   |
+| 5 Blue Stripe   | Ref +    | A     | Z+      | Dir +    |       |1 = A   | TX-     | TX+   |
+| 6 Green         | Cos +    |       | B+      | Step +   | Cos + |        |         |       |
+| 7 Brown Stripe  |          | VCC   | VCC     | VCC      | VCC   |7 = VCC | VCC     | VCC   |
+| 8 Brown         | GND      | GND   | GND     | GND      | GND   |8 = GND | GND     | GND   |
 
 VCC = 5V / 12V
 
