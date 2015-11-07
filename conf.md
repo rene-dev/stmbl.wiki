@@ -24,8 +24,8 @@
 
 #### PID ####
 * conf0.pos_p pid velocity proportional gain (1/s)
-* conf0.acc_p pid velocity proportional gain (1/s)
-* conf0.acc_pi pid velocity integral gain (1/s)
+* conf0.acc_p pid acceleration proportional gain (1/s)
+* conf0.acc_pi pid acceleration integral gain (1/s)
 * conf0.cur_p pid current proportional gain
 * conf0.cur_i pid current integral gain
 * conf0.cur_ff pid current ff0 gain
