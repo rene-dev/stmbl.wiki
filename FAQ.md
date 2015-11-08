@@ -19,3 +19,5 @@ the main signal flow is: read inputs, error/state handling(adc.comp, enc*.comp, 
 
 Low speed IO and terminal is done in non-realtime. (term.comp, led.comp, fan.comp, brake.comp)
 The current layout (motsim branch, a bit different from master): http://crinq.de/stmbl/test.pdf
+###arm-none-eabi-gcc: error: unrecognized command line option '-fdiagnostics-color=always'
+Update your gcc, We suggest this one: https://launchpad.net/gcc-arm-embedded/+download
