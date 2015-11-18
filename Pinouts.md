@@ -65,3 +65,16 @@ FB0
 | 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | GND      | AIN      | GND   |
 
 VCC = 5V
+
+#### Sanyo Denki Absolute encoder
+Encoder -> cat
+* Black 8
+* Blue 4
+* Brown 5
+* Red 7
+#### Yaskawa Absolute encoder
+Encoder -> cat
+* 1 -> 7
+* 2 -> 8
+* 5 -> 5
+* 6 -> 4
