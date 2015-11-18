@@ -21,3 +21,5 @@ Low speed IO and terminal is done in non-realtime. (term.comp, led.comp, fan.com
 The current layout (motsim branch, a bit different from master): http://crinq.de/stmbl/test.pdf
 ###arm-none-eabi-gcc: error: unrecognized command line option '-fdiagnostics-color=always'
 Update your gcc, We suggest this one: https://launchpad.net/gcc-arm-embedded/+download
+###error: ‘sp_get_port_description’ was not declared in this scope
+Use libserialport version >=0.1.1
