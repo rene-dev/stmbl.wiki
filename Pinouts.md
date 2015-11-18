@@ -72,9 +72,20 @@ Encoder -> cat
 * Blue 4
 * Brown 5
 * Red 7
+
 #### Yaskawa Absolute encoder
 Encoder -> cat
 * 1 -> 7
 * 2 -> 8
 * 5 -> 5
 * 6 -> 4
+
+#### Omron Absolute encoder
+Encoder -> cat
+* 1 Shield
+* 2 BAT-
+* 3 GND
+* 4 D-
+* 5 BAT+
+* 6 5V
+* 7 D+
