@@ -22,12 +22,12 @@ FB
 ##### STMBL 3.3 RJ45 Pinout
 | Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu  | Mesa SS | RS422 |
 | --------------- | :--------| :-----| :-------|:---------|:------|:-------|:--------|:------|
-| 1 Orange Stripe | Sin +    |       | A+      |          | Sin + |        | RX+     | RX+   |
-| 2 Orange        | Sin -    |       | A-      |          | Sin - |        | RX-     | RX-   |
-| 3 Green Stripe  | Cos -    |       | B-      | Step -   | Cos - |        |         |       |
-| 4 Blue          | Ref -    | B     | Z-      | Dir -    |       |2 = B   | TX+     | TX-   |
-| 5 Blue Stripe   | Ref +    | A     | Z+      | Dir +    |       |1 = A   | TX-     | TX+   |
-| 6 Green         | Cos +    |       | B+      | Step +   | Cos + |        |         |       |
+| 1 Orange Stripe | Sin +    |       | A+      | STEP +   | Sin + |        | RX+     | RX+   |
+| 2 Orange        | Sin -    |       | A-      | STEP -   | Sin - |        | RX-     | RX-   |
+| 3 Green Stripe  | Cos -    |       | B-      | DIR -    | Cos - |        |         |       |
+| 4 Blue          | Ref -    | B     | Z-      |          |       |2 = B   | TX+     | TX-   |
+| 5 Blue Stripe   | Ref +    | A     | Z+      |          |       |1 = A   | TX-     | TX+   |
+| 6 Green         | Cos +    |       | B+      | DIR +    | Cos + |        |         |       |
 | 7 Brown Stripe  |          | VCC   | VCC     | VCC      | VCC   |7 = VCC | VCC     | VCC   |
 | 8 Brown         | GND      | GND   | GND     | GND      | GND   |8 = GND | GND     | GND   |
 
@@ -55,12 +55,12 @@ FB0
 ##### STMBL 3.4 RJ45 Pinout
 | Pin/Color       | RS485 | RS422 | UART | USART | UART HD | USART HD | SPI    | SPI HD | QUAD | Step/Dir | Resolver | 1 Vpp |
 | --------------- | :-----| :-----| :----| :-----| :-------| :--------| :------| :------| :----| :--------|:---------|:------|
-| 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  |          | SIN +    | SIN + |
-| 2 Orange        |       | B     | RX - | RX -  |         |          | MISO - |        | A -  |          | SIN -    | SIN - |
-| 3 Green Stripe  |       |       |      | CLK + |         | CLK +    | CLK +  | CLK +  | B +  | Step +   | COS +    | COS + |
-| 4 Blue          | B     | Z     | TX - | TX -  | TX/RX - | TX/RX -  | MOSI - | MOSI - |      | Dir -    | REF -    |       |
-| 5 Blue Stripe   | A     | Y     | TX + | TX +  | TX/RX + | TX/RX +  | MOSI + | MOSI + |      | Dir +    | REF +    |       |
-| 6 Green         |       |       |      | CLK - |         | CLK -    | CLK -  | CLK -  | B -  | Step -   | COS -    | COS - |
+| 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  | STEP +   | SIN +    | SIN + |
+| 2 Orange        |       | B     | RX - | RX -  |         |          | MISO - |        | A -  | STEP -   | SIN -    | SIN - |
+| 3 Green Stripe  |       |       |      | CLK + |         | CLK +    | CLK +  | CLK +  | B +  | DIR +    | COS +    | COS + |
+| 4 Blue          | B     | Z     | TX - | TX -  | TX/RX - | TX/RX -  | MOSI - | MOSI - |      |          | REF -    |       |
+| 5 Blue Stripe   | A     | Y     | TX + | TX +  | TX/RX + | TX/RX +  | MOSI + | MOSI + |      |          | REF +    |       |
+| 6 Green         |       |       |      | CLK - |         | CLK -    | CLK -  | CLK -  | B -  | DIR -    | COS -    | COS - |
 | 7 Brown Stripe  | VCC   | VCC   | VCC  | VCC   | VCC     | VCC      | VCC    | VCC    | VCC  | VCC      | VCC      | VCC   |
 | 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | GND      | AIN      | GND   |
 
