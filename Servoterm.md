@@ -5,6 +5,8 @@
 * wxwidgets >= 3.0
 * libserialport http://sigrok.org/wiki/Libserialport
 
+If you don't know how to get these on Ubuntu/Debian see continuous integration config: https://github.com/rene-dev/stmbl/blob/master/.travis.yml
+
 ##### Compiling
 
     cd term/
