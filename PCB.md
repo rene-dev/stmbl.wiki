@@ -25,7 +25,7 @@ Parts are about 70€
 #### SJ1 ####
 Close for resolvers with a 1:1 transmission ratio
 
-**Note: not needed anymore on some firmware versions.**
+**Note: not needed anymore.**
 #### JP4 ####
 Fan supply voltage, 12V or 24V
 #### JP5 ####
@@ -35,7 +35,7 @@ Command supply voltage, 5V or 12V
 #### JP9 ####
 enable feed for resolver excitation coil, connect 1-2, 3-4
 
-**Note: not needed anymore on some firmware versions.**
+**Note: not needed anymore.**
 ### Post-assembly testing on V3.3 ###
 * verify erratas are met
 * visually inspect board for solder bridges
