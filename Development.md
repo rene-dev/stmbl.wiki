@@ -29,8 +29,8 @@ To use a stm32f4 discovery as stlink programmer:
 Mostly new stuff, should always work.
 ###motsim
 Simulation and PID stuff, may be broken at any time.
-###adm_res
-Resolver excitation using rs485 driver. works, but needs testing.
+###new_hal
+new hal component format
 ###new_scope
 New terminal software using wxMathPlot. experimental.
 ###troller
