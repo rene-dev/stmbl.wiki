@@ -19,9 +19,8 @@ SWD requires an st-link programmer which can be found on ebay, or on any STM Dis
 
 to flash via SWD:  
 
-stm32f4 bootloader **make boot_flash**  
-
-stm32f103 main app **make hv_flash**
+stm32f405 bootloader **make boot_flash**  
+stm32f103 main app **make hv_flash**  
 
 JP1 and JP7 are the SWD headers for the f1 and f4 respectively.
 
