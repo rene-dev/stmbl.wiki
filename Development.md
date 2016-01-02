@@ -17,8 +17,10 @@ The bootloader can also entered by shorting DIO to GND.
 ###Using SWD
 SWD requires an st-link programmer which can be found on ebay, or on any STM Discovery board, and stlink to be installed https://github.com/texane/stlink
 
-to flash 
-stm32f4 bootloader **make boot_flash**
+to flash via SWD:  
+
+stm32f4 bootloader **make boot_flash**  
+
 stm32f103 main app **make hv_flash**
 
 JP1 and JP7 are the SWD headers for the f1 and f4 respectively.
