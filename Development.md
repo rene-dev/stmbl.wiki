@@ -2,6 +2,14 @@
 * gcc-arm-none-eabi-gcc https://launchpad.net/gcc-arm-embedded/+download
 * stlink https://github.com/texane/stlink
 
+## Linux udev rules
+    SUBSYSTEM=="usb", ACTION!="add", GOTO="objdev_rules_end"
+    #stmbl
+    ATTR{idVendor}=="0483", ATTR{idProduct}=="5740", ENV{ID_MM_DEVICE_IGNORE}="1", GROUP="users", MODE="0666"
+    #ST USB bootloader
+    ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", GROUP="users", MODE="0666"
+    LABEL="objdev_rules_end"
+
 ##flashing STMBL
 stmbl has an USB bootloader to flash the f4. This requires dfu-util to be installed.
 to enter the bootloader type **bootloader** in Servoterm.
