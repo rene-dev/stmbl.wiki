@@ -13,14 +13,32 @@
 * conf0.max_dc_cur max DC current (A)
 
 #### Feedback ####
-* conf0.fb_offset offset feedback to magnetic field (rad)
-* conf0.autophase use autophasing for feedback offset
-* conf0.fb_rev feedback reverse
-* conf0.fb_res feedback resolution (1/rad)
-* conf0.sin_offset adc sin offset
-* conf0.cos_offset adc cos offset
-* conf0.sin_gain adc sin gain
-* conf0.cos_gain adc cos gain
+##### conf0.fb_type #####
+1 = Encoder  
+2 = Resolver  
+3 = sin/cos 1vpp  
+8 = Mitsubishi absolute encoder  
+9 = Yaskawa absolute encoder  
+10 = Sick Hyperface  
+11 = Sanyo Denki absolute encoder  
+
+##### conf0.fb_offset #####
+offset feedback to magnetic field (rad)
+
+##### conf0.autophase #####
+use autophasing for feedback offset
+##### conf0.fb_rev #####
+feedback reverse
+##### conf0.fb_res #####
+feedback resolution (1/rad)
+##### conf0.sin_offset #####
+adc sin offset
+##### conf0.cos_offset #####
+adc cos offset
+##### conf0.sin_gain #####
+adc sin gain
+##### conf0.cos_gain #####
+adc cos gain
 
 #### PID ####
 * conf0.pos_p pid velocity proportional gain (1/s)
