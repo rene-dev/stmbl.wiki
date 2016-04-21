@@ -7,6 +7,14 @@
 
 If you don't know how to get these on Ubuntu/Debian see continuous integration config: https://github.com/rene-dev/stmbl/blob/master/.travis.yml
 
+###### OSX
+* install Xcode
+* install home-brew http://brew.sh
+* brew install cmake wxwidgets pkg-config
+* brew tap rene-dev/sigrok
+* brew install --HEAD libserialport
+
+
 ##### Compiling
 
     cd term/
@@ -14,6 +22,7 @@ If you don't know how to get these on Ubuntu/Debian see continuous integration c
     cd build/
     cmake ../
     make
+
 
 ####Using Servoterm
 ##### Testing HAL
