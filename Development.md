@@ -1,6 +1,7 @@
 ##### Requirements
 * gcc-arm-none-eabi-gcc https://launchpad.net/gcc-arm-embedded/+download
 * stlink https://github.com/texane/stlink
+* STM32 virtual COMport: http://www2.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-stm32102.html
 
 ## Linux udev rules
     SUBSYSTEM=="usb", ACTION!="add", GOTO="objdev_rules_end"
