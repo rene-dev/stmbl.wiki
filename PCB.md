@@ -45,9 +45,9 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * flash f1 firmware
 * flash f4 firmware
 * connect via servoterm
-* check pwm2uart0.dc_cur, should be around 0, but not exactly 0, if not check R10 and R11
-* check pwm2uart0.dc_volt, should be the voltage on X9, test with 24v, if not check R1, R12, R2, R9
-* check pwm2uart0.hv_temp, should be room temperature in °C, if not check R4
+* check hv0.dc_cur, should be around 0, but not exactly 0, if not check R10 and R11
+* check hv0.dc_volt, should be the voltage on X9, test with 24v, if not check R1, R12, R2, R9
+* check hv0.hv_temp, should be room temperature in °C, if not check R4
 * if they all read 0, there is no communication to f1. check power and firmware.
 * set jumpers and firmware for used feedback system
 * check feedback system with servoterm
