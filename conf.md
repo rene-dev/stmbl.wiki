@@ -11,6 +11,7 @@
 * conf0.max_force max torque (Nm)
 * conf0.max_ac_cur max AC current (A)
 * conf0.max_dc_cur max DC current (A)
+* conf0.mot_type 0 = ac async, 1 = DC
 
 #### Feedback ####
 ##### conf0.fb_type #####
@@ -27,12 +28,15 @@ offset feedback to magnetic field (rad)
 
 ##### conf0.autophase #####
 use autophasing for feedback offset
+* conf0.phase_time time used for autophasing
+* conf0.phase_cur current used for autophasing
 ##### conf0.fb_rev #####
 feedback reverse
 ##### conf0.fb_res #####
 feedback resolution (1/rad)
 ##### conf0.sin_offset #####
 adc sin offset
+offsets and gains for analog input. only needed for sin/cos or resolvers, when high precision is required.
 ##### conf0.cos_offset #####
 adc cos offset
 ##### conf0.sin_gain #####
