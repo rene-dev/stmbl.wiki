@@ -30,19 +30,13 @@ offset feedback to magnetic field (rad)
 use autophasing for feedback offset
 * conf0.phase_time time used for autophasing
 * conf0.phase_cur current used for autophasing
+
 ##### conf0.fb_rev #####
 feedback reverse
 ##### conf0.fb_res #####
-feedback resolution (1/rad)
-##### conf0.sin_offset #####
-adc sin offset
+feedback resolution (1/rev)
+##### conf0.sin_offset conf0.cos_offset conf0.sin_gain conf0.cos_gain#####
 offsets and gains for analog input. only needed for sin/cos or resolvers, when high precision is required.
-##### conf0.cos_offset #####
-adc cos offset
-##### conf0.sin_gain #####
-adc sin gain
-##### conf0.cos_gain #####
-adc cos gain
 
 #### PID ####
 * conf0.pos_p pid velocity proportional gain (1/s)
@@ -54,7 +48,7 @@ adc cos gain
 
 #### Command ####
 * conf0.cmd_rev command reverse
-* conf0.cmd_res command resolution (1/rad)
+* conf0.cmd_res command resolution (1/rev)
 
 #### Limits ####
 * conf0.max_volt voltage limit (V)
@@ -76,3 +70,7 @@ adc cos gain
 
 #### Misc ####
 * conf0.out_rev output reverse
+* conf0.cmd_unit unit of command, current, velocity or position mode. not implemented.
+* conf0.en_condition how the drive is enabled. not implemented.
+* conf0.error_out how the drive reports errors. not implemented.
+* conf0.pos_static keep position after error. not implemented, will be removed.
