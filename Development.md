@@ -3,6 +3,8 @@
 * stlink https://github.com/texane/stlink
 * For windows: STM32 virtual COMport: http://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-stm32102.html
 
+sudo usermod -a -G dialout username
+
 ## Linux udev rules
     SUBSYSTEM=="usb", ACTION!="add", GOTO="objdev_rules_end"
     #stmbl
