@@ -1,5 +1,5 @@
 Interfaces:
-* Meas SmartSerial = full-duplex UART
+* Mesa SmartSerial = full-duplex UART
 * Encoder = QUAD
 * Resolver = SIN/COS
 * SSI, BiSS, EnDAT = half-duplex SPI
