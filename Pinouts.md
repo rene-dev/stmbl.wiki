@@ -33,7 +33,7 @@ FB
 
 VCC = 5V / 12V
 
-#### PCB Version 3.4
+#### PCB Version 4.0
 CMD
 * full/half-duplex U(S)ART
 * full/half-duplex SPI
