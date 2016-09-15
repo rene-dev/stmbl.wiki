@@ -51,11 +51,11 @@ offsets and gains for analog input. only needed for sin/cos or resolvers, when h
 * conf0.cmd_res command resolution (1/rev)
 
 #### Limits ####
-* conf0.max_volt voltage limit (V)
+* conf0.max_dc_volt voltage limit (V)
   * disable drive
-* conf0.high_volt brake resistor limit (V)
+* conf0.high_dc_volt brake resistor limit (V)
   * activate brake resistor
-* conf0.low_volt voltage limit (V)
+* conf0.low_dc_volt voltage limit (V)
   * disable drive
 * conf0.max_temp temperature limit (°C)
   * disable drive
