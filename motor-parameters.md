@@ -10,9 +10,10 @@ Unfortunately servo motor datasheets often lack a good description of the parame
 
 ### torque constant conf0.psi ###
 
-Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that where neither RMS nor peak-to-peak.
+There is no common ground for the toque constant. Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that were neither.
 
 How to determine psi:
+
 1. Drive motor at constant speed (lathe, power drill, ...)
 2. Connect an oscilloscope between two phases and measure frequency F (Hz) and peak-to-peak, line-to-line voltage U0 (V)
 3. Convert to line-to-neutral voltage U1 = U0/sqrt(3)
@@ -20,6 +21,7 @@ How to determine psi:
 5. Convert to torque constant conf0.psi = U2/F/2.0/PI
 
 It's also possible to measure psi directly with STMBL. Maybe even automatically in a future version.
+
 1. Disconnect the HV power, leave the servo connected.
 2. Connect with Servoterm, drag&drop this file into Servoterm: https://github.com/rene-dev/stmbl/blob/newstuff/conf/psi.txt
 3. Type `stop` and  `start`
