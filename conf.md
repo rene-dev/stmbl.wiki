@@ -1,6 +1,7 @@
 ### conf Pins ###
 #### Motor ####
-[measure parameters](https://github.com/rene-dev/stmbl/wiki/motor-parameters)
+[Here is a quick tutorial to measure AC servo parameters](https://github.com/rene-dev/stmbl/wiki/motor-parameters)
+
 * conf0.r phase-neutral resistance (ohm)
 * conf0.l phase-neutral inductance (henry)
 * conf0.j inertia (kg*m^2)
@@ -27,7 +28,8 @@
 offset feedback to magnetic field (rad)
 
 ##### conf0.autophase #####
-use autophasing for feedback offset
+Autophasing for feedback offset. <br>
+Set conf0.autophase to 1, enable drive (reset), the controller will determine the feedback offset.
 * conf0.phase_time time used for autophasing
 * conf0.phase_cur current used for autophasing
 
@@ -36,7 +38,7 @@ feedback reverse
 ##### conf0.fb_res #####
 feedback resolution (1/rev)
 ##### conf0.sin_offset conf0.cos_offset conf0.sin_gain conf0.cos_gain#####
-offsets and gains for analog input. only needed for sin/cos or resolvers, when high precision is required.
+Offsets and gains for analog input. Only needed for sin/cos or if high precision with resolvers is required.
 
 #### PID ####
 * conf0.pos_p pid velocity proportional gain (1/s)
@@ -51,6 +53,7 @@ offsets and gains for analog input. only needed for sin/cos or resolvers, when h
 * conf0.cmd_res command resolution (1/rev)
 
 #### Limits ####
+Exceeding a limit results in an action.
 * conf0.max_dc_volt voltage limit (V)
   * disable drive
 * conf0.high_dc_volt brake resistor limit (V)
@@ -68,7 +71,7 @@ offsets and gains for analog input. only needed for sin/cos or resolvers, when h
 * conf0.max_sat max saturation time (s)
   * disable drive
 
-#### Misc ####
+#### Misc and Deprecated ####
 * conf0.out_rev output reverse
 * conf0.cmd_unit unit of command, current, velocity or position mode. not implemented.
 * conf0.en_condition how the drive is enabled. not implemented.

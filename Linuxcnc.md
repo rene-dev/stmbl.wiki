@@ -1,3 +1,5 @@
+Example config for Mesa Smart Serial & STMBL:
+
     setp lin2rev.0.scale 5
     net xenable axis.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable-00
     net xfault hm2_5i25.0.stbl.0.0.fault-00 => axis.0.amp-fault-in

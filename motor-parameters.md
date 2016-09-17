@@ -1,3 +1,5 @@
+Unfortunately servo motor datasheets often lack a good description of the parameters. There is a difference between line-to-line and phase resistance and inductance.
+
 ### resistance conf0.r ###
 1. measure line-to-line resistance R
 2. convert to phase resistance conf0.r = R/2
@@ -7,8 +9,21 @@
 2. convert to phase inductance conf0.l = L/2
 
 ### torque constant conf0.psi ###
-1. drive motor at constant speed (lathe, power drill, ...)
-2. measure frequency F (Hz) and peak-to-peak, line-to-line voltage U0 (V)
-3. convert to line-to-neutral voltage U1 = U0/sqrt(3)
-3. convert to amplitude U2 = U1/2
-3. convert to torque constant conf0.psi = U2/F/2.0/PI
+
+Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that where neither RMS nor peak-to-peak.
+
+How to determine psi:
+1. Drive motor at constant speed (lathe, power drill, ...)
+2. Connect an oscilloscope between two phases and measure frequency F (Hz) and peak-to-peak, line-to-line voltage U0 (V)
+3. Convert to line-to-neutral voltage U1 = U0/sqrt(3)
+4. Convert to amplitude U2 = U1/2
+5. Convert to torque constant conf0.psi = U2/F/2.0/PI
+
+It's also possible to measure psi directly with STMBL. Maybe even automatically in a future version.
+1. Disconnect the HV power, leave the servo connected.
+2. Connect with Servoterm, drag&drop this file into Servoterm: https://github.com/rene-dev/stmbl/blob/newstuff/conf/psi.txt
+3. Type `stop` and  `start`
+4. Turn the shaft of the motor. You can use your hand for a rough estimation, but it's probably better to drive with a cordless drill. The closer to the nominal RPM rating, the more accurate the result will be. There is no need to turn the shaft continuously, a quick short turn of one revolution is sufficient.
+5. Type `psi0.max_psi` and you will get the peak psi value that was measured. You can set `conf0.psi = psi0.max_psi` now. If you did not drive the motor reasonably fast, the proper psi value is probably a couple percent higher.
+
+Motor parameters working fine? Don't forget to type `save`.
