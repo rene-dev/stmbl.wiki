@@ -26,6 +26,6 @@ It's also possible to measure psi directly with STMBL. Maybe even automatically 
 2. Connect with Servoterm, drag&drop this file into Servoterm: https://github.com/rene-dev/stmbl/blob/newstuff/conf/psi.txt
 3. Type `stop` and  `start`
 4. Turn the shaft of the motor. You can use your hand for a rough estimation, but it's probably better to drive with a cordless drill. The closer to the nominal RPM rating, the more accurate the result will be. There is no need to turn the shaft continuously, a quick short turn of one revolution is sufficient.
-5. Type `psi0.max_psi` and you will get the peak psi value that was measured. You can set `conf0.psi = psi0.max_psi` now. If you did not drive the motor reasonably fast, the proper psi value is probably a couple percent higher.
+5. Type `psi0.max_psi` and you will get the peak psi value that was measured. You can set `conf0.psi` to the measured peak psi value now. If you did not drive the motor reasonably fast, the proper psi value is probably a couple percent higher.
 
 Motor parameters working fine? Don't forget to type `save`.
