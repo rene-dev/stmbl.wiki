@@ -1,4 +1,4 @@
-Unfortunately servo motor datasheets often lack a good description of the parameters. There is a difference between line-to-line and phase resistance and inductance.
+Unfortunately servo motor datasheets often lack a good description of the parameters. There is a difference between line-to-line and phase values.
 
 ### resistance conf0.r ###
 1. measure line-to-line resistance R
