@@ -1,3 +1,5 @@
+####What are the new features of the version 4.0 you are working on?####
+more IOs, more feedback, endat support, phase current sensing, designed to be put on a cooler with din rail clip
 ####Does it work with DC Servos?
 Yes, but a UHU servo is probably the better choice. DC servos usually operate at a much lower voltage, and the IGBT module we use is not very efficient at low voltages.
 ####Does it work with Stepper motors?
