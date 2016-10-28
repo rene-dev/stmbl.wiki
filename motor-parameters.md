@@ -12,13 +12,14 @@ Unfortunately servo motor datasheets often lack a good description of the parame
 There is no common ground for the toque constant. Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that were neither.
 
 How to determine psi:
-
+#### Scope ####
 1. Drive motor at constant speed (lathe, power drill, ...)
 2. Connect an oscilloscope between two phases and measure frequency F (Hz) and peak, line-to-line voltage U0 (V)
 3. Convert to line-to-neutral voltage U1 = U0/sqrt(3)
 4. Convert to amplitude U2 = U1/2
 5. Convert to torque constant conf0.psi = U2/F/2.0/PI
 
+#### STMBL ####
 It's also possible to measure psi directly with STMBL. Maybe even automatically in a future version.
 
 1. Disconnect the HV power, leave the servo connected.
@@ -26,5 +27,10 @@ It's also possible to measure psi directly with STMBL. Maybe even automatically 
 3. Type `stop` and  `start`
 4. Turn the shaft of the motor. You can use your hand for a rough estimation, but it's probably better to drive with a cordless drill. The closer to the nominal RPM rating, the more accurate the result will be. There is no need to turn the shaft continuously, a quick short turn of one revolution is sufficient.
 5. Type `psi0.max_psi` and you will get the peak psi value that was measured. You can set `conf0.psi` to the measured peak psi value now. If you did not drive the motor reasonably fast, the proper psi value is probably a couple percent higher.
+
+
+#### KV ####
+psi = 60.0 / #POLE_PAIRS / sqrt(3) / 2.0 / PI / KV
+
 
 Motor parameters working fine? Don't forget to type `save`.
