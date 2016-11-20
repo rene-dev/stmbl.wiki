@@ -19,7 +19,7 @@ FB
 * QUAD
 * SIN/COS
 
-##### STMBL 3.3 RJ45 Pinout
+##### STMBL 3 RJ45 Pinout
 | Pin/Color       | Resolver | RS485 | Encoder | Step/Dir | 1 Vpp | Mitsu  | Mesa SS | RS422 |
 | --------------- | :--------| :-----| :-------|:---------|:------|:-------|:--------|:------|
 | 1 Orange Stripe | Sin +    |       | A+      | STEP +   | Sin + |        | RX+     | RX+   |
@@ -52,7 +52,7 @@ FB0
 * QUAD
 * SIN/COS 1Vpp
 
-##### STMBL 4.0 RJ45 Pinout
+##### STMBL 4 RJ45 Pinout
 | Pin/Color       | RS485 | RS422 | UART | USART | UART HD | USART HD | SPI    | SPI HD | QUAD | Step/Dir | Resolver | 1 Vpp |
 | --------------- | :-----| :-----| :----| :-----| :-------| :--------| :------| :------| :----| :--------|:---------|:------|
 | 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  | STEP +   | SIN +    | SIN + |
