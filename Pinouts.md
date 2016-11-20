@@ -52,7 +52,7 @@ FB0
 * QUAD
 * SIN/COS 1Vpp
 
-##### STMBL 3.4 RJ45 Pinout
+##### STMBL 4.0 RJ45 Pinout
 | Pin/Color       | RS485 | RS422 | UART | USART | UART HD | USART HD | SPI    | SPI HD | QUAD | Step/Dir | Resolver | 1 Vpp |
 | --------------- | :-----| :-----| :----| :-----| :-------| :--------| :------| :------| :----| :--------|:---------|:------|
 | 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  | STEP +   | SIN +    | SIN + |
