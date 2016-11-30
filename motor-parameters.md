@@ -8,6 +8,10 @@ Unfortunately servo motor datasheets often lack a good description of the parame
 1. measure line-to-line inductance L
 2. convert to phase inductance conf0.l = L/2
 
+### polepair count conf0.polecount ###
+1. attach a power supply to the motor (limit the current)
+2. turn the motor one rotation and count the number N of positions it snaps in conf0.polecount = N
+
 ### torque constant conf0.psi ###
 There is no common ground for the toque constant. Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that were neither.
 
