@@ -1,3 +1,4 @@
 1. Set your cmd type "conf0.cmd_type = 1" (look in the [code](https://github.com/rene-dev/stmbl/blob/master/src/link.h#L4-L20))
-2. Save the config "save"
-3. Reset STMBL "reset"
+2. Set the cmd resolution "conf0.cmd_res = 1024"
+3. Save the config "save"
+4. Reset STMBL "reset"
