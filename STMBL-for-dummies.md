@@ -7,3 +7,4 @@
 7. Enable [autophasing](https://github.com/rene-dev/stmbl/wiki/autophase)
 8. [Test your motor](https://github.com/rene-dev/stmbl/wiki/sim)
 9. Set the [command](https://github.com/rene-dev/stmbl/wiki/cmd)
+10. [In case of Failure](https://github.com/rene-dev/stmbl/wiki/troubleshoot)
