@@ -3,5 +3,6 @@
 3. Build a [cable](https://github.com/rene-dev/stmbl/wiki/Pinouts)
 4. Set the [feedback](https://github.com/rene-dev/stmbl/wiki/fb)
 5. Measure [motor parameters](https://github.com/rene-dev/stmbl/wiki/motor-parameters)
-6. [Test your motor](https://github.com/rene-dev/stmbl/wiki/sim)
-7. Set the [command](https://github.com/rene-dev/stmbl/wiki/cmd)
+6. Enable [autophasing](https://github.com/rene-dev/stmbl/wiki/autophase)
+7. [Test your motor](https://github.com/rene-dev/stmbl/wiki/sim)
+8. Set the [command](https://github.com/rene-dev/stmbl/wiki/cmd)
