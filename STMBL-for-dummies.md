@@ -1,0 +1,7 @@
+1. Build a [PCB](https://github.com/rene-dev/stmbl/wiki/PCB)
+2. [Flash it](https://github.com/rene-dev/stmbl/wiki/Development)
+3. Build a [cable](https://github.com/rene-dev/stmbl/wiki/Pinouts)
+4. Set the [feedback](https://github.com/rene-dev/stmbl/wiki/fb)
+5. Measure [motor parameters](https://github.com/rene-dev/stmbl/wiki/motor-parameters)
+6. [Test your motor](https://github.com/rene-dev/stmbl/wiki/sim)
+7. Set the [command](https://github.com/rene-dev/stmbl/wiki/cmd)
