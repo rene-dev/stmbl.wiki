@@ -53,4 +53,4 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * check hv0.hv_temp, should be room temperature in °C, if not check R4
 * if they all read 0, there is no communication to f1. check power and firmware.
 * set jumpers and firmware for used feedback system
-* check feedback system with servoterm
+* [Check feedback system](https://github.com/rene-dev/stmbl/wiki/fb) with servoterm
