@@ -1,3 +1,4 @@
+This is the old wx based servoterm. Currently we suggest using the browser based servoterm. https://github.com/STMBL/Servoterm-app
 ####Building Servoterm
 ##### Requirements
 * cmake >= 2.8
