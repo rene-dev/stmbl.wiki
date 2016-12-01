@@ -1,3 +1,4 @@
+# Version 3 #
 ### Bill of material ###
 Parts are about 70€
 
@@ -20,6 +21,7 @@ Parts are about 70€
 * 5v encoders will fry the f4, use new values from updated BOM(R19,R26 = 470)!
 * hw version 3.2: drain and source swapped on Q1 and Q3
 * hw version 3.3: jp6 24v jumper setting is 5v
+* uart on rj45 pin 1 and 2 is inverted. for rs422 commands like smartserial this requires switching pin 1 and 2 in the cable, or using a fpga firmware which inverts the pin.
 
 ### Jumpers ###
 #### SJ1 ####
@@ -36,7 +38,7 @@ Command supply voltage, 5V or 12V
 enable feed for resolver excitation coil, connect 1-2, 3-4
 
 **Note: not needed anymore.**
-### Post-assembly testing on V3.3 ###
+### Post-assembly testing ###
 * verify erratas are met
 * visually inspect board for solder bridges
 * connect 24v to X8, limit to 0.15A. current should be about 0.1A
