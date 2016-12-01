@@ -1,4 +1,5 @@
 # Version 3 #
+if you want to build version 3, use version 3.4
 ### Bill of material ###
 Parts are about 70€
 
