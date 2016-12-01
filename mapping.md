@@ -1,3 +1,4 @@
+# Version 3 #
 #### PCB Version 3.3
 ##### F4
 | connector | signal      | pin  | function block | usage |
@@ -142,7 +143,7 @@
 |           | TX           | PA2  | USART2:TX      |       |
 
 
-#### PCB Version 3.4
+# Version 4 #
 ##### F4
 | signal   | function blocks                | pins             | note                      |
 |:---------|:-------------------------------|:-----------------|:--------------------------|
