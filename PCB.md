@@ -21,7 +21,7 @@ Parts are about 70€
 * 5v encoders will fry the f4, use new values from updated BOM(R19,R26 = 470)!
 * hw version 3.2: drain and source swapped on Q1 and Q3
 * hw version 3.3: jp6 24v jumper setting is 5v
-* uart on rj45 pin 1 and 2 is inverted. for rs422 commands like smartserial this requires switching pin 1 and 2 in the cable, or using a fpga firmware which inverts the pin.
+* uart on command rj45 pin 1 and 2 is inverted. for rs422 commands like smartserial this requires switching pin 1 and 2 in the cable, or using a fpga firmware which inverts the pin.
 
 ### Jumpers ###
 #### SJ1 ####
