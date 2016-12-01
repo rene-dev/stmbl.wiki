@@ -1,18 +1,21 @@
-Unfortunately servo motor datasheets often lack a good description of the parameters. There is a difference between line-to-line and phase values.
+Unfortunately servo motor datasheets often lack a good description of the parameters. There is a difference between line-to-line and phase values. Here are listed the most important motor parameters and how to determine them.
 
-### resistance conf0.r ###
+### resistance conf0.r (ohm) ###
 1. measure line-to-line resistance R
 2. convert to phase resistance conf0.r = R/2
 
-### inductance conf0.l ###
+### inductance conf0.l (henry) ###
 1. measure line-to-line inductance L
 2. convert to phase inductance conf0.l = L/2
 
-### polepair count conf0.polecount ###
+### moment of inertia conf0.j (kg*m^2) ###
+1. read moment of inertia from datasheet
+
+### polepair count conf0.polecount () ###
 1. attach a power supply to the motor (limit the current)
 2. turn the motor one rotation and count the number N of positions it snaps in conf0.polecount = N
 
-### torque constant conf0.psi ###
+### torque constant conf0.psi (Nm/A) ###
 There is no common ground for the toque constant. Some manufacturers state the current in RMS, others in peak-to-peak. We also stumbled over values that were neither.
 
 How to determine psi:
@@ -37,7 +40,7 @@ It's also possible to measure psi directly with STMBL. Maybe even automatically 
 psi = 60.0 / #POLE_PAIRS / sqrt(3) / 2.0 / PI / KV
 
 
-### phase offset conf0.fb_offset ###
+### phase offset conf0.fb_offset (rad) ###
 Determine  phase offset by [autophasing](https://github.com/rene-dev/stmbl/wiki/autophase).
 
 
