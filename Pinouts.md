@@ -7,7 +7,7 @@ Interfaces:
 * Sanyo Denki = half-duplex UART
 * Hyperface = SIN/COS + half-duplex UART
 
-#### PCB Version 3.1 - 3.3
+# Version 3 #
 CMD
 * RS485 (UART)
 * RS422 (UART)
@@ -52,7 +52,7 @@ FB0
 * QUAD
 * SIN/COS 1Vpp
 
-##### STMBL 4 RJ45 Pinout
+# Version 4 #
 | Pin/Color       | RS485 | RS422 | UART | USART | UART HD | USART HD | SPI    | SPI HD | QUAD | Step/Dir | Resolver | 1 Vpp |
 | --------------- | :-----| :-----| :----| :-----| :-------| :--------| :------| :------| :----| :--------|:---------|:------|
 | 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  | STEP +   | SIN +    | SIN + |
@@ -65,7 +65,7 @@ FB0
 | 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | GND      | AIN      | GND   |
 
 VCC = 5V
-
+# Common Encoder pinouts #
 #### Sanyo Denki Absolute encoder
 Encoder -> cat
 * Black 8
