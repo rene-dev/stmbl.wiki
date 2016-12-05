@@ -1,4 +1,8 @@
-Example config for Mesa Smart Serial & STMBL:
+STMBL supports Mesa Smartserial to communicate with linuxcnc. http://linuxcnc.org/docs/html/man/man9/sserial.9.html
+
+
+
+## Example config for Mesa Smart Serial & STMBL: ##
 
     setp lin2rev.0.scale 5
     net xenable axis.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable-00
