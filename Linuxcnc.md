@@ -1,10 +1,14 @@
 STMBL supports Mesa Smartserial to communicate with linuxcnc. http://linuxcnc.org/docs/html/man/man9/sserial.9.html
+
 https://www.youtube.com/watch?v=5CKMrOy0ZXk
 
 # Version 3 #
 Version 3 can connect via rj45 to our db25 bob: https://github.com/rene-dev/stmbl/tree/master/hw/kicad/bob/db25_bob
-which plugs into any DB25 mesa card, and provides full isolation.
+
+It plugs into any DB25 mesa card, and provides full isolation.
+
 Supported are 5i25, 6i25, 7i92, 7i80DB, 7i76E.
+
 To use stmbl with 7I74 or 7I44 you need to make a custom cable.
 # Version 4 #
 The same applys for version 4. additionally, version 4 can also plug directly into a 7I74 or 7I44.
