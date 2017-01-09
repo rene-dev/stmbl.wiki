@@ -54,3 +54,10 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * if they all read 0, there is no communication to f1. check power and firmware.
 * set jumpers and firmware for used feedback system
 * [check feedback system](https://github.com/rene-dev/stmbl/wiki/fb) with servoterm
+# Version 4.0 (8d5b97c) #
+### Errata ###
+* LNK pinout incorrect, requires bodging
+* GND plane problem, requires bridge
+* f3 uart silkscreen incorrect. read from the other direction.
+* act4088 inductor package too small
+* insufficient input protection on 24v input
