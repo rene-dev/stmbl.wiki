@@ -1,4 +1,5 @@
 # Version 3 #
+
 if you want to build version 3, use version 3.4
 ### Bill of material ###
 Parts are about 70€
@@ -54,7 +55,9 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * if they all read 0, there is no communication to f1. check power and firmware.
 * set jumpers and firmware for used feedback system
 * [check feedback system](https://github.com/rene-dev/stmbl/wiki/fb) with servoterm
+
 # Version 4.0 (8d5b97c) #
+
 ### Errata ###
 * LNK pinout incorrect, requires bodging
 * GND plane problem, requires bridge
