@@ -64,3 +64,5 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * f3 uart silkscreen incorrect. read from the other direction.
 * act4088 inductor package too small
 * insufficient input protection on 24v input
+* f3 pwm signals switched to silk screen (inverted / not inverted)
+* 12V regulator gets hot
