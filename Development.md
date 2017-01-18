@@ -17,6 +17,8 @@ Linux udev rules:
     ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", GROUP="users", MODE="0666"
     LABEL="objdev_rules_end"
 
+if you get AT commands showing up in servoterm: http://www.pezzino.ch/stm32f3-discovery-usb-virtual-com-port/
+
 
 ## Flashing STMBL Hardware
 
