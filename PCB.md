@@ -66,3 +66,6 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * insufficient input protection on 24v input
 * f3 pwm signals switched to silk screen (inverted / not inverted)
 * 12V regulator gets hot
+
+* to use smartserial and the mesa pinout with v4.0 apply this fix:
+![v4-sserial-fix](http://rene-dev.github.io/v4-sserial-fix.JPG)
