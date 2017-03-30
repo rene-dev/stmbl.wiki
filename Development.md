@@ -31,7 +31,7 @@ When the firmware is corrupted, or to flash the f1 micro controller on the high 
 
 The bootloader can also entered by shorting DIO to GND.
 
-###Using SWD
+### Using SWD
 SWD requires an st-link programmer which can be found on ebay, or on any STM Discovery board. Install stlink: https://github.com/texane/stlink
 
 Flash via SWD:  
