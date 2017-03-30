@@ -1,4 +1,4 @@
-####Using Servoterm
+#### Using Servoterm
 ##### Testing HAL
 HAL can be tested without any hardware connected to the STM32F4discovery.
 * Flash STM32F4discovery(STlink and USB OTG must be connected)
