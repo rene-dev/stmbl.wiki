@@ -13,6 +13,7 @@ To use stmbl with 7I74 or 7I44 you need to make a custom cable.
 # Version 4 #
 The same applys for version 4. additionally, version 4 can also plug directly into a 7I74 or 7I44.
 # Example config for Position mode with Position feedback ##
+install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
 
     setp lin2rev.0.scale 5
     net xenable axis.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable-00
