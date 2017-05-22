@@ -23,5 +23,5 @@ install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob
     net xposfb hm2_5i25.0.stbl.0.0.pos_fb => lin2rev.0.fb-in
     net xmposfb lin2rev.0.fb-out => axis.0.motor-pos-fb
 
-#STMBL config
+# STMBL config
 conf0.cmd_type = 12
