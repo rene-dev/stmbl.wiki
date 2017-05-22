@@ -12,7 +12,7 @@ Supported are 5i25, 6i25, 7i92, 7i80DB, 7i76E.
 To use stmbl with 7I74 or 7I44 you need to make a custom cable.
 # Version 4 #
 The same applys for version 4. additionally, version 4 can also plug directly into a 7I74 or 7I44.
-# Example config for Position mode with Position feedback ##
+# Example LinuxCNC HAL config for Position mode with Position feedback ##
 install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
 
     setp lin2rev.0.scale 5
@@ -22,3 +22,6 @@ install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob
     net xmposcmd lin2rev.0.cmd-out => hm2_5i25.0.stbl.0.0.pos_cmd
     net xposfb hm2_5i25.0.stbl.0.0.pos_fb => lin2rev.0.fb-in
     net xmposfb lin2rev.0.fb-out => axis.0.motor-pos-fb
+
+#STMBL config
+conf0.cmd_type = 12
