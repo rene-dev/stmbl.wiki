@@ -1,4 +1,4 @@
-STMBL supports Mesa Smartserial to communicate with linuxcnc. http://linuxcnc.org/docs/html/man/man9/sserial.9.html
+STMBL supports Mesa Smartserial to communicate with LinuxCNC. http://linuxcnc.org/docs/html/man/man9/sserial.9.html
 
 https://www.youtube.com/watch?v=5CKMrOy0ZXk
 
@@ -20,9 +20,27 @@ To use stmbl with 7I74 or 7I44 you need to make a custom cable.
 
 # Version 4 #
 The same applys for version 4. additionally, version 4 can also plug directly into a 7I74 or 7I44.
-# Example LinuxCNC HAL config for Position mode with Position feedback ##
-install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
 
+# STMBL config
+via servoterm, set
+
+    conf0.cmd_type = 12
+
+to make use of the smart serial link.
+
+# Example: HAL config for Position mode with Position feedback ##
+
+First, install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
+
+This is an example for one axis, Mesa 5i25 and one stmbl board, added to a .hal file in a machine config:
+
+    # At the beginning of your HAL config, load the lin2rev module:
+    loadrt lin2rev
+
+    # The following line is best placed between [HOSTMOT2](BOARD).0.read and [HOSTMOT2](BOARD).0.write calls.
+    addf lin2rev.0 		      servo-thread
+
+    # This is an example for position mode, position feedback for the x-axis:
     setp lin2rev.0.scale 5
     net xenable axis.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable-00
     net xfault hm2_5i25.0.stbl.0.0.fault-00 => axis.0.amp-fault-in
@@ -31,5 +49,6 @@ install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob
     net xposfb hm2_5i25.0.stbl.0.0.pos_fb => lin2rev.0.fb-in
     net xmposfb lin2rev.0.fb-out => axis.0.motor-pos-fb
 
-# STMBL config
-conf0.cmd_type = 12
+# Example: Full Machine Config with STMBL boards, Mesa 7i80, Mesa 7i77, Analog Outputs, Encoder Inputs
+
+See <https://github.com/aShure/cnc-configs/tree/master/justinbieber>
