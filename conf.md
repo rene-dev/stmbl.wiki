@@ -41,12 +41,24 @@ feedback resolution (1/rev)
 Offsets and gains for analog input. Only needed for sin/cos or if high precision with resolvers is required.
 
 #### PID ####
-* conf0.pos_p pid velocity proportional gain (1/s)
-* conf0.acc_p pid acceleration proportional gain (1/s)
-* conf0.acc_pi pid acceleration integral gain (1/s)
+
+In all modes:
 * conf0.cur_p pid current proportional gain
 * conf0.cur_i pid current integral gain
 * conf0.cur_ff pid current ff0 gain
+
+When driven in velocity mode (default)
+* conf0.pos_p pid velocity proportional gain (1/s)
+* conf0.acc_p pid acceleration proportional gain (1/s)
+* conf0.acc_pi pid acceleration integral gain (1/s)
+
+When driven in position mode (e.g. via serial link to LinuxCNC)
+* conf0.pos_p pid position proportional gain (1/s)
+* conf0.vel_p pid velocity proportional gain (1/s)
+* conf0.vel_i pid velocity integral gain (1/s)
+* FIXME: conf0.vel_g pid velocity
+* FIXME: conf0.g pid
+
 
 #### Command ####
 * conf0.cmd_rev command reverse
