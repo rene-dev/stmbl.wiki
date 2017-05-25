@@ -8,3 +8,10 @@ Autophasing is the routine used to determine the relative position of encoder wi
   2. Set the offset "conf0.fb_offset = xyz" (in rad)
   3. Disable autophasing "conf0.autophase = 0"
 5. Save the config "save"
+
+To fine tune the offset:
+
+1. Motor should not be coupled to anything.
+2. Execute a repeated motion with parameters high enough that the motor can barely follow, so a following error is clearly visible. e.g. set up a fast sinus, see https://github.com/rene-dev/stmbl/wiki/sim-and-jog
+3. Tune conf0.fb_offset until following error is equal into both directions.
+4. "save"
