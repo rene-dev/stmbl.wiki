@@ -4,7 +4,7 @@
 | 24V       | 0        | 15  | 24  | 25  | 25       | V    |      |
 | 24V       |          |     | 0.2 | 6   | 8        | A    | 1    |
 | HV        | 0        | 24  | 320 | 380 | 400      | V    |      |
-| HV        | -25      | -15 |     | 15  | 25       | A    | 2    |
+| HV        | -28      | -15 |     | 15  | 28       | A    | 2    |
 | CMD       | -7       | 0   |     | 5   | 12       | V    |      |
 | CMD       | -250     | -50 |     | 50  | 250      | mA   |      |
 | FB VPP    | 0        | 0   |     | 12  | 24       | V    |      |
@@ -16,8 +16,9 @@
 | output    | 0        | 0   |     | 3   | 4        | A    |      |
 | input     | -36      | -24 |     | 24  | 36       | V    |      |
 | IO        | 0        | 0   |     | 5   | 5        | V    |      |
-| UVW       | 0        | 0   |     | 320 | 400      | V    |      |
-| UVW       | -28      | -17 |     | 17  | 28       | A    |      |
+| UVW       | 0        | 0   |     | 380 | 400      | V    |      |
+| UVW       | -30      | -28 |     | 28  | 30       | A    |      |
+| UVW avg.  |          | -17 |     | 17  |          | A    | 2    |
 
 note 1: depends on brake, fan and encoder consumption  
 note 2: depends on PCB and driver cooling  
