@@ -13,6 +13,7 @@
 | FB diff.  | -24      | -5  |     | 5   | 24       | V    |      |
 | FB diff.  |          | 0.3 | 1   | 1.2 |          | Vpp  | 3    |
 | FB        | -100     | -15 |     | 15  | 100      | mA   |      |
+
 note 1: depends on brake, fan and encoder consumption
 
 note 2: depends on PCB and driver cooling
