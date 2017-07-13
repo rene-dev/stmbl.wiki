@@ -58,11 +58,11 @@ FB0
 | 1 Orange Stripe |       | A     | RX + | RX +  |         |          | MISO + |        | A +  | STEP +   | SIN +    | SIN + |
 | 2 Orange        |       | B     | RX - | RX -  |         |          | MISO - |        | A -  | STEP -   | SIN -    | SIN - |
 | 3 Green Stripe  |       |       |      | CLK + |         | CLK +    | CLK +  | CLK +  | B +  | DIR +    | COS +    | COS + |
-| 4 Blue          | B     | Z     | TX - | TX -  | TX/RX - | TX/RX -  | MOSI - | MOSI - |      |          | REF -    |       |
-| 5 Blue Stripe   | A     | Y     | TX + | TX +  | TX/RX + | TX/RX +  | MOSI + | MOSI + |      |          | REF +    |       |
+| 4 Blue          | B     | Z     | TX - | TX -  | TX/RX - | TX/RX -  | MOSI - | MOSI - | Z-   | EN-      | REF -    |       |
+| 5 Blue Stripe   | A     | Y     | TX + | TX +  | TX/RX + | TX/RX +  | MOSI + | MOSI + | Z+   | EN+      | REF +    |       |
 | 6 Green         |       |       |      | CLK - |         | CLK -    | CLK -  | CLK -  | B -  | DIR -    | COS -    | COS - |
-| 7 Brown Stripe  | VCC   | VCC   | VCC  | VCC   | VCC     | VCC      | VCC    | VCC    | VCC  | VCC      | VCC      | VCC   |
-| 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | GND      | AIN      | GND   |
+| 7 Brown Stripe  | VCC   | VCC   | VCC  | VCC   | VCC     | VCC      | VCC    | VCC    | VCC  | FAULT+   | VCC      | VCC   |
+| 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | FAULT-   | AIN      | GND   |
 
 VCC = 5V
 # Common Encoder pinouts #
