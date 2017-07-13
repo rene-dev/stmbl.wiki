@@ -61,8 +61,8 @@ FB0
 | 4 Blue          | B     | Z     | TX - | TX -  | TX/RX - | TX/RX -  | MOSI - | MOSI - | Z-   | EN-      | REF -    |       |
 | 5 Blue Stripe   | A     | Y     | TX + | TX +  | TX/RX + | TX/RX +  | MOSI + | MOSI + | Z+   | EN+      | REF +    |       |
 | 6 Green         |       |       |      | CLK - |         | CLK -    | CLK -  | CLK -  | B -  | DIR -    | COS -    | COS - |
-| 7 Brown Stripe  | VCC   | VCC   | VCC  | VCC   | VCC     | VCC      | VCC    | VCC    | VCC  | FAULT+   | VCC      | VCC   |
-| 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | FAULT-   | AIN      | GND   |
+| 7 Brown Stripe  | VCC   | VCC   | VCC  | VCC   | VCC     | VCC      | VCC    | VCC    | VCC  | FAULT+   | AIN      | VCC   |
+| 8 Brown         | GND   | GND   | GND  | GND   | GND     | GND      | GND    | GND    | GND  | FAULT-   | GND      | GND   |
 
 VCC = 5V
 # Common Encoder pinouts #
