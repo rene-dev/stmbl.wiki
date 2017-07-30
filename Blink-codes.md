@@ -20,7 +20,7 @@ The Red LED will blink according to this list:
 6. Inverter Error
 7. Inverter Overtemperature Error 
 8. Inverter Under/Overvoltage Error
-9. Motor Overtemperature Error
+9. Motor Overtemperature Error or Error from Driver Module (HV side)
 
 #### Legacy Blink codes ####
 1. Overvoltage
