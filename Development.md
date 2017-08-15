@@ -22,12 +22,13 @@ if you get AT commands showing up in servoterm: http://www.pezzino.ch/stm32f3-di
 
 ## Flashing STMBL Hardware
 
-STMBL has an USB bootloader to flash the f4. This requires dfu-util to be installed.
-To enter the bootloader type `bootloader` in Servoterm.
+STMBL has a USB bootloader on both controllers to flash new firmware. This requires dfu-util to be installed.
 
-Flashing with dfu-util can be invoked by `make btburn`. If dfu-util detects multiple targets, make sure to connect only one STMBL board. The bootloader should be entered automatically. If not, adjust the printf statement in the btburn target to your device.
+Flashing the LV side with dfu-util can be invoked by `make btburn`. If dfu-util detects multiple targets, make sure to connect only one STMBL board. The bootloader should be entered automatically. If not, adjust the printf statement in the btburn target to your device.
 
-When the firmware is corrupted, or to flash the f1 micro controller on the high voltage side, you need to flash via SWD (serial wire debug). In the future it will be possible to flash both MCUs with the bootloader, and also work if a firmware on the MCU is corrupted.
+Flashing the HV side can be done with `make -f stm32f303/Makefile btburn`. There is a bug with the F3 processor on the HV side where you probably have to plug cycle the USB connection a couple of times to successfully enter the bootloader when flashing with dfu-util.
+
+When the firmware is corrupted, or to flash the f1 micro controller on the high voltage side of older STMBL v3, you need to flash via SWD (serial wire debug).
 
 The bootloader can also entered by shorting DIO to GND.
 
