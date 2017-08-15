@@ -14,7 +14,7 @@
 * conf0.max_dc_cur max DC current (A)
 * conf0.mot_type 0 = ac async, 1 = DC
 
-#### Feedback ####
+#### Feedback, up to v4 ####
 ##### conf0.fb_type #####
 1 = Encoder  
 2 = Resolver  
@@ -39,6 +39,10 @@ feedback reverse
 feedback resolution (1/rev)
 ##### conf0.sin_offset conf0.cos_offset conf0.sin_gain conf0.cos_gain#####
 Offsets and gains for analog input. Only needed for sin/cos or if high precision with resolvers is required.
+
+#### Feedback, from v4-new-hal ####
+
+TODO
 
 #### PID ####
 
