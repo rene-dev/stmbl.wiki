@@ -22,25 +22,19 @@ To use stmbl with 7I74 or 7I44 you need to make a custom cable.
 The same applys for version 4. additionally, version 4 can also plug directly into a 7I74 or 7I44.
 
 # STMBL config
-via servoterm, set
+    # At the beginning of your STMBL config, load sserial:
+    link sserial
 
-    conf0.cmd_type = 12
-
-to make use of the smart serial link.
-
+    # set the scale
+    linrev0.scale = 5
 # Example: HAL config for Position mode with Position feedback ##
 
 First, install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
 
 This is an example for one axis, Mesa 5i25 and one stmbl board, added to a .hal file in a machine config:
 
-    # At the beginning of your STMBL config, load sserial:
-    link sserial
 
-    # set the scale
-    linrev0.scale = 5
-
-    # This is an example for position mode, position feedback for the x-axis:
+    # This is an example for linuxcnc hal in position mode for the x-axis:
     net xposcmd joint.0.motor-pos-cmd  => hm2_Issy.0.stbl.0.3.pos_cmd
     net xvelcmd joint.0.vel-cmd        => hm2_Issy.0.stbl.0.3.vel_cmd
     net xposfb  joint.0.motor-pos-fb  <=  hm2_Issy.0.stbl.0.3.pos_fb
