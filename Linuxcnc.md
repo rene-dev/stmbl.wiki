@@ -34,20 +34,19 @@ First, install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/ki
 
 This is an example for one axis, Mesa 5i25 and one stmbl board, added to a .hal file in a machine config:
 
-    # At the beginning of your HAL config, load the lin2rev module:
-    loadrt lin2rev
+    # At the beginning of your STMBL config, load sserial:
+    link sserial
 
-    # The following line is best placed between [HOSTMOT2](BOARD).0.read and [HOSTMOT2](BOARD).0.write calls.
-    addf lin2rev.0 		      servo-thread
+    # set the scale
+    linrev0.scale = 5
 
     # This is an example for position mode, position feedback for the x-axis:
-    setp lin2rev.0.scale 5
-    net xenable axis.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable-00
-    net xfault hm2_5i25.0.stbl.0.0.fault-00 => axis.0.amp-fault-in
-    net xposcmd axis.0.motor-pos-cmd => lin2rev.0.cmd-in
-    net xmposcmd lin2rev.0.cmd-out => hm2_5i25.0.stbl.0.0.pos_cmd
-    net xposfb hm2_5i25.0.stbl.0.0.pos_fb => lin2rev.0.fb-in
-    net xmposfb lin2rev.0.fb-out => axis.0.motor-pos-fb
+    net xposcmd joint.0.motor-pos-cmd  => hm2_Issy.0.stbl.0.3.pos_cmd
+    net xvelcmd joint.0.vel-cmd        => hm2_Issy.0.stbl.0.3.vel_cmd
+    net xposfb  joint.0.motor-pos-fb  <=  hm2_Issy.0.stbl.0.3.pos_fb
+    net xenable joint.0.amp-enable-out => hm2_Issy.0.stbl.0.3.enable
+    net xfault  joint.0.amp-fault-in  <=  hm2_Issy.0.stbl.0.3.fault
+    net xindex  joint.0.index-enable  <=> hm2_Issy.0.stbl.0.3.index_enable
 
 # Example: Full Machine Config with STMBL boards, Mesa 7i80, Mesa 7i77, Analog Outputs, Encoder Inputs
 
