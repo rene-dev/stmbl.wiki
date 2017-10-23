@@ -29,18 +29,16 @@ The same applys for version 4. additionally, version 4 can also plug directly in
     linrev0.scale = 5
 # Example: HAL config for Position mode with Position feedback ##
 
-First, install lin2rev: https://github.com/rene-dev/stmbl/blob/newstuff-v4/hw/kicad/bob/firmware/lin2rev.comp
-
 This is an example for one axis, Mesa 5i25 and one stmbl board, added to a .hal file in a machine config:
 
 
     # This is an example for linuxcnc hal in position mode for the x-axis:
-    net xposcmd joint.0.motor-pos-cmd  => hm2_Issy.0.stbl.0.3.pos_cmd
-    net xvelcmd joint.0.vel-cmd        => hm2_Issy.0.stbl.0.3.vel_cmd
-    net xposfb  joint.0.motor-pos-fb  <=  hm2_Issy.0.stbl.0.3.pos_fb
-    net xenable joint.0.amp-enable-out => hm2_Issy.0.stbl.0.3.enable
-    net xfault  joint.0.amp-fault-in  <=  hm2_Issy.0.stbl.0.3.fault
-    net xindex  joint.0.index-enable  <=> hm2_Issy.0.stbl.0.3.index_enable
+    net xposcmd joint.0.motor-pos-cmd  => hm2_5i25.0.stbl.0.0.pos_cmd
+    net xvelcmd joint.0.vel-cmd        => hm2_5i25.0.stbl.0.0.vel_cmd
+    net xposfb  joint.0.motor-pos-fb  <=  hm2_5i25.0.stbl.0.0.pos_fb
+    net xenable joint.0.amp-enable-out => hm2_5i25.0.stbl.0.0.enable
+    net xfault  joint.0.amp-fault-in  <=  hm2_5i25.0.stbl.0.0.fault
+    net xindex  joint.0.index-enable  <=> hm2_5i25.0.stbl.0.0.index_enable
 
 # Example: Full Machine Config with STMBL boards, Mesa 7i80, Mesa 7i77, Analog Outputs, Encoder Inputs
 
