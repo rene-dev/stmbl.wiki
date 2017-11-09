@@ -1,3 +1,19 @@
+# Version 4.0 (8d5b97c) #
+(Version 3 below)
+
+[BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
+
+### Errata ###
+* LNK pinout incorrect, requires bodging
+* GND plane problem, requires bridge
+* f3 uart silkscreen incorrect. read from the other direction.
+* act4088 inductor package too small
+* insufficient input protection on 24v input
+* f3 pwm signals switched to silk screen (inverted / not inverted)
+* 12V regulator gets hot
+
+* to use smartserial and the mesa pinout with v4.0 apply [this](http://rene-dev.github.io/v4-sserial-fix.JPG) fix.
+
 # Version 3 #
 
 if you want to build version 3, use version 3.4
@@ -55,16 +71,3 @@ enable feed for resolver excitation coil, connect 1-2, 3-4
 * if they all read 0, there is no communication to f1. check power and firmware.
 * set jumpers and firmware for used feedback system
 * [check feedback system](https://github.com/rene-dev/stmbl/wiki/fb) with servoterm
-
-# Version 4.0 (8d5b97c) #
-
-### Errata ###
-* LNK pinout incorrect, requires bodging
-* GND plane problem, requires bridge
-* f3 uart silkscreen incorrect. read from the other direction.
-* act4088 inductor package too small
-* insufficient input protection on 24v input
-* f3 pwm signals switched to silk screen (inverted / not inverted)
-* 12V regulator gets hot
-
-* to use smartserial and the mesa pinout with v4.0 apply [this](http://rene-dev.github.io/v4-sserial-fix.JPG) fix.
