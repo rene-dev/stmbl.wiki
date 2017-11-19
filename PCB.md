@@ -11,7 +11,7 @@
 (Version 3 below)
 
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
-(Note: the above BOM actually seems to be for version 4.1)
+(Note: this above BOM actually seems to be for version 4.1)
 
 ### Errata ###
 * LNK pinout incorrect, requires bodging
