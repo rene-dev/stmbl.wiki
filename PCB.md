@@ -1,7 +1,17 @@
+# Version 4.1 (74d51d5) #
+(Version 4.0 below)
+
+[BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
+
+### Errata ###
+*UNKNOWN* needs input from someone who actually knows.  Until documented otherwise assume that all 4.0 errata are still present.
+
+
 # Version 4.0 (8d5b97c) #
 (Version 3 below)
 
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
+(Note: the above BOM actually seems to be for version 4.1)
 
 ### Errata ###
 * LNK pinout incorrect, requires bodging
