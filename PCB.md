@@ -4,14 +4,13 @@
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
 
 ### Errata ###
-*UNKNOWN* needs input from someone who actually knows.  Until documented otherwise assume that all 4.0 errata are still present.
-
+* 12V regulator gets warm
 
 # Version 4.0 (8d5b97c) #
 (Version 3 below)
 
 [BOM on google docs](https://docs.google.com/spreadsheets/d/1IwqUYJ2h1fNHfWP3Vojqm3VMXABZegB81Csw3d6qM84/edit?usp=sharing)
-(Note: this above BOM actually seems to be for version 4.1)
+(Note: this above BOM is for version 4.1)
 
 ### Errata ###
 * LNK pinout incorrect, requires bodging
@@ -21,9 +20,8 @@
 * insufficient input protection on 24v input
 * f3 pwm signals switched to silk screen (inverted / not inverted)
 * 12V regulator gets hot
-
 * to use smartserial and the mesa pinout with v4.0 apply [this](http://rene-dev.github.io/v4-sserial-fix.JPG) fix.
-(not needed in v4.1)
+
 
 # Version 3 #
 
