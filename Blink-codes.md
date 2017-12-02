@@ -1,4 +1,4 @@
-#### V4 LED Description ####
+#### LED Description ####
 
 1. Normal Operation
  * No Error (Green LED on top illuminated. Good!)
@@ -8,24 +8,19 @@
  * Soft fault, resettable (Red LED blinks according to the list below)
  * Hard fault, bad! (All LEDs on top blink.)
 
-#### V4 Blink Code ####
+#### Blink Code ####
 
 The Red LED will blink according to this list:
 
-1. Command Error
-2. FB0 Error
-3. FB1 Error
-4. Position Error
-5. Saturation Error
-6. Inverter Error
-7. Inverter Overtemperature Error 
-8. Inverter Under/Overvoltage Error
-9. Motor Overtemperature Error or Inverter Error
-
-#### Legacy Blink codes ####
-1. Overvoltage
-2. Overtemperature
-3. Position Error
-4. Overcurrent
-5. Saturation Error
-6. Feedback Error
+1. Command error
+2. Feedback error
+3. Commutation feedback error
+4.  Joint feedback error
+5.  Position error
+6.  Saturation error
+7.  HV CRC error
+8.  HV timeout error
+9.  Overtemperature error
+10. High/Low voltage error
+11. HV fault
+12.  Motor overtemperature
