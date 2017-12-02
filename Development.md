@@ -35,11 +35,6 @@ The bootloader can also entered by shorting DIO to GND.
 ### Using SWD
 SWD requires an st-link programmer which can be found on ebay, or on any STM Discovery board. Install stlink: https://github.com/texane/stlink
 
-Flash via SWD:  
-
-`make boot_flash` for the stm32f405 bootloader <br>
-`make hv_flash` for the stm32f103 main app (high voltage side)  
-
 For v4 boards, flashing via SWD:
 * For the STM32 F4 (low voltage):<br>
 `make flash` <br>
@@ -48,23 +43,6 @@ For v4 boards, flashing via SWD:
 `make -f stm32f303/Makefile flash` <br>
 `make -f f3dfu/Makefile flash` <br>
 
-JP1 and JP7 are the SWD headers for the f1 and f4 respectively.
-
 To use an stm32f4 discovery as an stlink programmer:
 * remove both jumpers from CN3 on the discovery board
 * connect pin 2,3,4,5 of the SWD connector to CLK,GND,DIO,RST on the STMBL board
-* `make burn`
-
-## Branches
-### master
-Mostly new stuff, should always work.
-### newstuff
-Experimental new stuff, not guaranteed to always work.
-### motsim
-Simulation and PID stuff, may be broken at any time.
-### new_hal
-New hal component format
-### new_scope
-New terminal software using wxMathPlot. experimental.
-### troller
-f1 firmware development for the troller.
