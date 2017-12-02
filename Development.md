@@ -40,6 +40,14 @@ Flash via SWD:
 `make boot_flash` for the stm32f405 bootloader <br>
 `make hv_flash` for the stm32f103 main app (high voltage side)  
 
+For v4 boards, flashing via SWD:
+* For the STM32 F4 (low voltage):<br>
+`make flash`<br>
+`make -f bootloader/Makefile flash<br>
+* For the STM32 F3 (high voltage):<br>
+`make -f stm32f303/Makefile flash`<br>
+`make -f f3dfu/Makefile flash`<br>
+
 JP1 and JP7 are the SWD headers for the f1 and f4 respectively.
 
 To use an stm32f4 discovery as an stlink programmer:
