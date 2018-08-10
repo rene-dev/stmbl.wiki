@@ -42,9 +42,8 @@ psi = 60.0 / #POLE_PAIRS / sqrt(3) / 2.0 / PI / KV
 #### Nm/A ####
 psi = (Nm/A) / 2.0 * 3.0 / #POLE_PAIRS
 
-### phase offset conf0.fb_offset (rad) ###
-Determine  phase offset by [autophasing](https://github.com/rene-dev/stmbl/wiki/autophase).
-
+### phase offset conf0.mot_fb_offset (rad) ###
+TODO com_test
 
 ### save ###
 Motor parameters working fine? Don't forget to type `save`.
