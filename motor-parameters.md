@@ -44,6 +44,3 @@ psi = (Nm/A) / 2.0 * 3.0 / #POLE_PAIRS
 
 ### phase offset conf0.mot_fb_offset (rad) ###
 TODO com_test
-
-### save ###
-Motor parameters working fine? Don't forget to type `save`.
