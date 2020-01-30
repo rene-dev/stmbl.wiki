@@ -92,3 +92,26 @@ Encoder -> cat
 * 5 BAT+
 * 6 5V
 * 7 D+
+
+#### Panasonic absolute encoder
+     _____
+    |1 2 3|
+    |4_5_6|
+* 1 NC
+* 2 D+
+* 3 D-
+* 4 5V
+* 5 GND
+* 6 Shield
+
+       _____
+      |2 4 6\
+      |1_3_5/
+
+* 1 5V
+* 2 GND
+* 3 (5V)
+* 4 (GND)
+* 5 D+
+* 6 D-
+* Case Shield
