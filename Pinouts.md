@@ -81,9 +81,9 @@ Encoder -> cat
 * 6 -> 4
 
 #### Omron Absolute encoder
-     __________
-    | 4 3 2 1  |
-     \__7_6_5__/
+     _________
+    | 4 3 2 1 |
+     \_7_6_5_/
 Encoder -> cat
 * 1 Shield
 * 2 BAT-
