@@ -17,7 +17,9 @@ Linux udev rules:
     ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", GROUP="users", MODE="0666"
     LABEL="objdev_rules_end"
 
-if you get AT commands showing up in servoterm: http://www.pezzino.ch/stm32f3-discovery-usb-virtual-com-port/
+If you get AT commands showing up in servoterm some application is sending commands to the virtual serial port despite the `ENV{ID_MM_DEVICE_IGNORE}="1"` above.  For example on xfce with debian 10, ModemManger may need to be stopped with `systemctl disable ModemManager.service` or removed with `sudo apt-get purge modemmanager`
+
+
 
 
 ## Flashing STMBL Hardware
