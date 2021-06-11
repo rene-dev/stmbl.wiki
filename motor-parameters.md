@@ -40,7 +40,7 @@ It's also possible to measure psi directly with STMBL. Maybe even automatically 
 psi = 60.0 / #POLE_PAIRS / sqrt(3) / 2.0 / PI / KV
 
 #### Nm/A ####
-psi = (Nm/A) / 2.0 * 3.0 / #POLE_PAIRS
+psi = (Nm/A) / 3.0 * 2.0 / #POLE_PAIRS
 
 ### phase offset conf0.mot_fb_offset (rad) ###
 TODO com_test
